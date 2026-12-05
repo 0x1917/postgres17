@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/platform-linux%2Famd64-blue?logo=linux&logoColor=white)](#run)
 [![License](https://img.shields.io/github/license/0x1917/postgres-shared)](https://github.com/0x1917/postgres-shared/blob/master/LICENSE)
 
-PostgreSQL 17 with **pgvector**, **VectorChord**, **PostGIS** and **pg_cron** preinstalled, on
+PostgreSQL 17 with **pgvector**, **VectorChord**, **PostGIS**, and **pg_cron** preinstalled, on
 the official `postgres` image and its entrypoint. One database server for every app on
 your Unraid box, including apps whose extension needs would otherwise each demand a
 dedicated database container. Install it from the Community Applications plugin, or manually
